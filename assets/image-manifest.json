@@ -1,4 +1,21 @@
 {
+  "airfryer-chicken-drumsticks-hero.jpg": [
+    {
+      "src": "assets\\images\\airfryer-chicken-drumsticks-hero-480.webp",
+      "width": 480,
+      "height": 358
+    },
+    {
+      "src": "assets\\images\\airfryer-chicken-drumsticks-hero-960.webp",
+      "width": 960,
+      "height": 717
+    },
+    {
+      "src": "assets\\images\\airfryer-chicken-drumsticks-hero-1440.webp",
+      "width": 1200,
+      "height": 896
+    }
+  ],
   "airfryer-syrniki-hero.jpg": [
     {
       "src": "assets\\images\\airfryer-syrniki-hero-480.webp",
