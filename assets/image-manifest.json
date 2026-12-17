@@ -560,6 +560,23 @@
       "height": 896
     }
   ],
+  "crunchy-protein-salad-roll-corn-hero.jpg": [
+    {
+      "src": "assets\\images\\crunchy-protein-salad-roll-corn-hero-480.webp",
+      "width": 480,
+      "height": 360
+    },
+    {
+      "src": "assets\\images\\crunchy-protein-salad-roll-corn-hero-960.webp",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "src": "assets\\images\\crunchy-protein-salad-roll-corn-hero-1440.webp",
+      "width": 1440,
+      "height": 1080
+    }
+  ],
   "curd-plombir-blueberry.jpg": [
     {
       "src": "assets\\images\\curd-plombir-blueberry-480.webp",
