@@ -16,6 +16,23 @@
       "height": 896
     }
   ],
+  "airfryer-chicken-veggies-containers-hero.jpg": [
+    {
+      "src": "assets\\images\\airfryer-chicken-veggies-containers-hero-480.webp",
+      "width": 480,
+      "height": 360
+    },
+    {
+      "src": "assets\\images\\airfryer-chicken-veggies-containers-hero-960.webp",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "src": "assets\\images\\airfryer-chicken-veggies-containers-hero-1440.webp",
+      "width": 1152,
+      "height": 864
+    }
+  ],
   "airfryer-syrniki-hero.jpg": [
     {
       "src": "assets\\images\\airfryer-syrniki-hero-480.webp",
