@@ -274,3 +274,4 @@ textarea{font:inherit;color:var(--ink);resize:vertical}button,input,select,summa
 .personal-dialog .dialog-header{position:sticky;top:0;background:var(--linen);z-index:3;padding:8px 0 16px}
 .cart-add-btn{font-size:14px}.ing-btn-scale,.ing-btn-swap-only,.ing-btn-remove{font-size:14px!important;min-height:44px!important}[data-theme="dark"] .cart-add-btn{background:var(--sage);color:#151311}[data-theme="dark"] .ing-btn-scale{color:#151311}[data-theme="dark"] .ing-btn-remove{color:#f1a6a6}
 .eyebrow,.hero-copy .eyebrow{font-size:14px;letter-spacing:1.2px}.hero-cover .cover-label small{font-size:14px}.meta-strip small,.nutrition-title small,.variant-btn small,.detail-caption{font-size:14px}
+.recipe-card.featured .card-body{justify-content:flex-start}
