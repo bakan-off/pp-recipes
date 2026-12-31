@@ -23,6 +23,7 @@ if (fs.existsSync('assets/recipes-data.js')) {
     assert(fs.existsSync(r.image));
     assert(r.title);
     for (const v of r.variants) {
+      if (v.image) assert(fs.existsSync(v.image), `Missing variant image: ${v.image}`);
       assert(v.baseServings >= 1 && v.baseServings <= 20);
       assert(v.total?.kcal > 0);
       assert(v.per100?.kcal > 0);

@@ -9,6 +9,7 @@ export function validateRecipe(r){
  for(const v of r.variants){
   assert(Number.isInteger(v.id)&&v.id>=1&&!ids.has(v.id),'Повторный или неверный id варианта');ids.add(v.id);
   assert(typeof v.name==='string'&&v.name.trim(),'Нужно имя варианта');assert(Number.isInteger(v.baseServings)&&v.baseServings>=1&&v.baseServings<=20,'Порций должно быть от 1 до 20');
+  if(v.image!==undefined)assert(typeof v.image==='string'&&/^[a-zA-Z0-9][a-zA-Z0-9._-]*\.(jpg|jpeg|png|webp)$/.test(v.image),'Фото варианта должно быть локальным файлом в корне');
   if(v.dishWeight!==undefined)assert(Number.isFinite(v.dishWeight)&&v.dishWeight>0&&v.dishWeight<=50000,'Недопустимый готовый вес');
   for(const key of ['total','per100']){const b=v[key];assert(Number.isFinite(b?.kcal)&&b.kcal>0,'Ккал должны быть положительными');for(const label of ['Белки','Жиры','Углеводы'])assert(b.macros?.some(x=>x.label===label&&Number.isFinite(x.value)&&x.value>=0),`Проверьте ${key}: ${label}`);}
   assert(Array.isArray(v.meta)&&v.meta.every(x=>typeof x.label==='string'&&typeof x.value==='string'),'Нужен meta с подписями');

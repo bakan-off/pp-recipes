@@ -2302,7 +2302,7 @@ const card = (r, i, fridge = new Set()) => {
   const missing = fridge.size ? v.ingredients.filter(x=>!x.group&&!/соль|перец|вода|специ/i.test(x.name)&&![...fridge].some(item=>x.name.toLowerCase().includes(item.toLowerCase().slice(0,-1)))) : [];
   const favs = getFavs();
   const isFav = favs.has(r.slug);
-  return `<a class="recipe-card ${i === 0 ? 'featured' : ''}" reveal href="${esc(r.slug)}">
+  return `<a class="recipe-card" href="${esc(r.slug)}">
     <div class="card-photo">
       <img ${imageAttrs(r.image)} alt="${esc(r.shortTitle)}" loading="lazy" decoding="async" width="600" height="450" style="view-transition-name:food-${esc(r.slug.replace(/[^a-z0-9]/gi,''))}">
       <span class="category-label">${esc(r.category)}</span>
@@ -2650,7 +2650,7 @@ function initRecipe(r) {
         <nav class="recipe-jumps" aria-label="Разделы рецепта"><a href="#ingredients">Ингредиенты</a><a href="#method">Шаги</a><a href="#nutrition">КБЖУ</a></nav>
       </div>
       <div class="detail-image">
-        <img id="detail-photo" ${imageAttrs(r.image)} alt="${esc(r.shortTitle)}" width="600" height="500" style="view-transition-name:food-${esc(r.slug.replace(/[^a-z0-9]/gi,''))}">
+        <img id="detail-photo" ${imageAttrs(variant.image || r.image)} alt="${esc(r.shortTitle)}" width="600" height="500" style="view-transition-name:food-${esc(r.slug.replace(/[^a-z0-9]/gi,''))}">
         <span class="detail-caption">${r.variants.length > 1 ? r.variants.length + ' вариаций рецепта' : 'Авторский рецепт'} · Вкус баланса</span>
       </div>
     </section>

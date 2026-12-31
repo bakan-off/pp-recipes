@@ -1,6 +1,6 @@
 # Инструкция для AI-агента (OpenCode / Antigravity / Cursor) — Проект `pp-recipes`
 
-Ты работаешь в репозитории статического сайта ПП-рецептов (`D:\PP-Recipes`, ветка `main`, деплой через GitHub Actions из папки `dist/`).
+Ты работаешь в репозитории статического сайта ПП-рецептов (`D:\PP-Recipes`, ветка `main`, публикация на GitHub Pages напрямую из корня ветки `main`).
 
 ## ⚡ Главное правило экономии токенов и безопасности
 1. **При добавлении или обновлении рецептов НИКОГДА не читай и не редактируй `assets/app.js` и `assets/styles.css` вручную** — для рецептов используй готовый генератор `node scripts/add-recipe.mjs <файл.json>`.
@@ -20,7 +20,7 @@
 
 ## 🚀 Алгоритм публикации рецепта (за 15 секунд)
 1. Сохрани JSON рецепта в `scripts/recipes/<slug>.json`.
-2. Если пользователь дал картинку — скопируй её в корень проекта `D:\PP-Recipes\<slug>.jpg` (скрипт сборки сам скопирует её в `dist/`).
+2. Если пользователь дал картинку — скопируй её в корень проекта `D:\PP-Recipes\<slug>.jpg` (оптимизация в WebP выполняется через `python scripts/optimize-images.py` или `publish.bat`).
 3. Выполни одной командой в терминале (через `;`):
    ```powershell
    node scripts/add-recipe.mjs scripts/recipes/<slug>.json; node scripts/build.mjs --sync-html; node scripts/check.mjs; git add .; git commit -m "feat: add <slug> recipe"; git push

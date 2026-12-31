@@ -41,6 +41,9 @@ for (const v of recipe.variants) {
 
 // 2. Фото должно быть подготовлено автором. Никаких скрытых сетевых запросов.
 assert(fs.existsSync(recipe.image), `Нет обложки ${recipe.image}. Скопируйте фото в корень проекта и повторите команду.`);
+for (const v of recipe.variants) {
+  if (v.image) assert(fs.existsSync(v.image), `Нет фото варианта ${v.image}. Скопируйте фото в корень проекта и повторите команду.`);
+}
 
 // 3. Обновление базы рецептов assets/recipes-data.js
 const dataPath = 'assets/recipes-data.js';
@@ -79,17 +82,9 @@ const htmlContent = `<!DOCTYPE html>
 `;
 fs.writeFileSync(cleanRecipe.slug, htmlContent, 'utf8');
 
-// 5. Автоматическое обновление счётчиков в scripts/check.mjs
+// 5. Подсчёт общего числа рецептов и вариаций
 const totalRecipes = recipes.length;
 const totalVariants = recipes.reduce((n, r) => n + r.variants.length, 0);
-if (fs.existsSync('scripts/check.mjs')) {
-  let checkCode = fs.readFileSync('scripts/check.mjs', 'utf8');
-  checkCode = checkCode
-    .replace(/assert\.equal\(recipes\.length,\s*\d+\)/g, `assert.equal(recipes.length, ${totalRecipes})`)
-    .replace(/assert\.equal\(recipes\.reduce\(\(n,\s*r\)\s*=>\s*n\s*\+\s*r\.variants\.length,\s*0\),\s*\d+\)/g, `assert.equal(recipes.reduce((n, r) => n + r.variants.length, 0), ${totalVariants})`)
-    .replace(/assert\.equal\(seenBarcodes\.size,\s*\d+\)/g, `assert.equal(seenBarcodes.size, ${totalVariants})`);
-  fs.writeFileSync('scripts/check.mjs', checkCode, 'utf8');
-}
 
 // 6. Удаление временного JSON-файла до сборки, если передан флаг --cleanup
 if (cleanup && fs.existsSync(jsonPath)) {
