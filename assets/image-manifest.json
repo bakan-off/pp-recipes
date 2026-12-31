@@ -16,6 +16,23 @@
       "height": 896
     }
   ],
+  "airfryer-chicken-veggies-cheese.jpg": [
+    {
+      "src": "assets/images/airfryer-chicken-veggies-cheese-480.webp",
+      "width": 480,
+      "height": 360
+    },
+    {
+      "src": "assets/images/airfryer-chicken-veggies-cheese-960.webp",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "src": "assets/images/airfryer-chicken-veggies-cheese-1440.webp",
+      "width": 1152,
+      "height": 864
+    }
+  ],
   "airfryer-chicken-veggies-containers-hero.jpg": [
     {
       "src": "assets/images/airfryer-chicken-veggies-containers-hero-480.webp",
@@ -29,6 +46,40 @@
     },
     {
       "src": "assets/images/airfryer-chicken-veggies-containers-hero-1440.webp",
+      "width": 1152,
+      "height": 864
+    }
+  ],
+  "airfryer-chicken-veggies-creamy.jpg": [
+    {
+      "src": "assets/images/airfryer-chicken-veggies-creamy-480.webp",
+      "width": 480,
+      "height": 360
+    },
+    {
+      "src": "assets/images/airfryer-chicken-veggies-creamy-960.webp",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "src": "assets/images/airfryer-chicken-veggies-creamy-1440.webp",
+      "width": 1152,
+      "height": 864
+    }
+  ],
+  "airfryer-chicken-veggies-teriyaki.jpg": [
+    {
+      "src": "assets/images/airfryer-chicken-veggies-teriyaki-480.webp",
+      "width": 480,
+      "height": 360
+    },
+    {
+      "src": "assets/images/airfryer-chicken-veggies-teriyaki-960.webp",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "src": "assets/images/airfryer-chicken-veggies-teriyaki-1440.webp",
       "width": 1152,
       "height": 864
     }

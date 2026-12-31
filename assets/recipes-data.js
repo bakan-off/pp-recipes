@@ -21,6 +21,7 @@ window.RECIPES = [
       {
         "id": 1,
         "name": "Вариант 1: Сливочный с мягким творогом 0,1% (на 1 контейнер)",
+        "image": "airfryer-chicken-veggies-creamy.jpg",
         "baseServings": 2,
         "dishWeight": 860,
         "meta": [
@@ -151,6 +152,7 @@ window.RECIPES = [
       {
         "id": 2,
         "name": "Вариант 2: Под румяной сырной корочкой (на 1 контейнер)",
+        "image": "airfryer-chicken-veggies-cheese.jpg",
         "baseServings": 2,
         "dishWeight": 775,
         "meta": [
@@ -281,6 +283,7 @@ window.RECIPES = [
       {
         "id": 3,
         "name": "Вариант 3: Азиатский вок с терияки (на 1 контейнер)",
+        "image": "airfryer-chicken-veggies-teriyaki.jpg",
         "baseServings": 2,
         "dishWeight": 775,
         "meta": [
